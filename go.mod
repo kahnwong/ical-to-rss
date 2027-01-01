@@ -7,7 +7,7 @@ require (
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/gorilla/feeds v1.2.0
 	github.com/joho/godotenv v1.5.1
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/samber/slog-fiber v1.22.2
 	github.com/samber/slog-zerolog/v2 v2.9.2
 )
